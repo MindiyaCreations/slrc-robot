@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+__MACOSX/
+._*
+
+# Arduino build output
+build/
+*.hex
+*.elf
+
+# Archives
+*.zip
