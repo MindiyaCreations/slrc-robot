@@ -2,7 +2,7 @@
 
 > A fully autonomous robot that runs the entire **Sri Lanka Robotics Challenge (SLRC) 2025 — University Category** arena on its own: grid line-following, colour-sorted ball handling, barcode (binary) decoding, box collection with a gripper arm, a 20° ramp, and a water-transfer task. Built by **Team ZEVEN (University of Moratuwa)** — which **won the University Category** as first-semester undergraduates in their very first university competition.
 
-![Result](https://img.shields.io/badge/🏆_University_Category-Champions-gold) ![Prize](https://img.shields.io/badge/Prize-Rs_150%2C000-gold) ![Team](https://img.shields.io/badge/Team-ZEVEN-orange) ![University](https://img.shields.io/badge/University_of-Moratuwa-8A1538)
+![Result](https://img.shields.io/badge/🏆_University_Category-Champions-gold) ![Team](https://img.shields.io/badge/Team-ZEVEN-orange) ![University](https://img.shields.io/badge/University_of-Moratuwa-8A1538)
 
 ![Platform](https://img.shields.io/badge/Arduino_Mega-ATmega2560-00979D) ![Steppers](https://img.shields.io/badge/NEMA_17_%2B_A4988-blue) ![Colour](https://img.shields.io/badge/TCS34725_Colour-blue) ![IMU](https://img.shields.io/badge/GY--521_IMU-blue) ![Proximity](https://img.shields.io/badge/APDS9960_%2B_Ultrasonic-blue) ![OLED](https://img.shields.io/badge/SSD1306_OLED-blue) ![CAD](https://img.shields.io/badge/Fusion_360_%7C_Laser--cut_%7C_3D_Printed-informational)
 
@@ -17,11 +17,11 @@
 
 **SLRC** (the Sri Lanka Robotics Challenge, organised by the ENTC, University of Moratuwa) sets a multi-task arena that a robot must complete **fully autonomously** — no remote control. **Zeven** navigates a line-grid course and chains six tasks end to end: moving and sorting coloured balls, decoding a barcode into a number, collecting boxes with a gripper arm, climbing a ramp, and transferring water to a target.
 
-Team **ZEVEN** took this on as **first-semester undergraduates** at the University of Moratuwa, in our first-ever university competition — and finished as **University Category Champions (Rs 150,000)**.
+Team **ZEVEN** took this on as **first-semester undergraduates** at the University of Moratuwa, in our first-ever university competition — and finished as **University Category Champions**.
 
 My contribution: I worked on the **firmware and the robot's electronics and mechatronic integration** alongside the team, which handled mechanical design, fabrication and the full build.
 
-🎓 First university competition · 🥇 Champions · 💰 Rs 150,000
+🎓 First university competition · 🥇 Champions
 
 ## The tasks
 
@@ -67,7 +67,7 @@ The firmware runs as a single **state machine** ([`firmware/zzMain/zzMain.ino`](
 
 ## 🏆 Recognition
 
-- 🥇 **Champions — SLRC 2025, University Category** (Rs 150,000), organised by the ENTC, University of Moratuwa.
+- 🥇 **Champions — SLRC 2025, University Category**, organised by the ENTC, University of Moratuwa.
 - Achieved as **first-semester undergraduates** in the team's first university competition.
 
 <p align="center">
