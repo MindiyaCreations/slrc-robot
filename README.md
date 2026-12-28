@@ -19,7 +19,7 @@
 
 Team **ZEVEN** took this on as **first-semester undergraduates** at the University of Moratuwa, in our first-ever university competition — and finished as **University Category Champions**.
 
-My contribution: I worked on the **firmware and the robot's electronics and mechatronic integration** alongside the team, which handled mechanical design, fabrication and the full build.
+My contribution: I worked on the **firmware, the robot's electronics, and the design of the robot**, together with the rest of Team ZEVEN.
 
 🎓 First university competition · 🥇 Champions
 
