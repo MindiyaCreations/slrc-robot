@@ -92,4 +92,4 @@ The firmware runs as a single **state machine** ([`firmware/zzMain/zzMain.ino`](
 ---
 
 ### Team ZEVEN
-Thisulaka Gunaweera · Mindiya Karunasinghe · Lahiru Perera · Isath Manvidu · Ravitha Perera
+Mindiya Karunasinghe · Thisulaka Gunaweera · Lahiru Perera · Isath Manvidu · Ravitha Perera
