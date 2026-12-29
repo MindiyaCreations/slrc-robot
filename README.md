@@ -23,6 +23,8 @@ My contribution: I worked on the **firmware, the robot's electronics, and the de
 
 🎓 First university competition · 🥇 Champions
 
+🎥 **[Competition footage](https://youtu.be/7YoBTFa3LSE)**
+
 ## The tasks
 
 The firmware runs as a single **state machine** ([`firmware/zzMain/zzMain.ino`](firmware/zzMain/zzMain.ino)) that steps through the arena task by task:
